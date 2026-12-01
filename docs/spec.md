@@ -98,9 +98,9 @@ Logo (left) · nav · large phone number + "Call Now" button (right). A small re
 
 **6. Why Choose Us** (5 simple badges in a row; they wrap to 2 columns on mobile, each with an icon and a short line)
 - **Mobile Service:** "We come to your location."
-- **Expert Technicians:** "Highly experienced professionals."
+- **Expert Technicians:** "Trained/professional technicians."
 - **Fast Response:** "Quick help when you need it."
-- **Licensed & Insured:** "Trained, professional technicians."
+- **Licensed & Insured:** "State licensed and certified."
 - **Satisfaction Guaranteed:** "We're not done until you're happy."
 
 **7. Our Services** (a 3×3 grid of large cards, each with an icon, a title, a 1–2 sentence description, and a "Call for this service" link)

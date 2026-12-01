@@ -44,9 +44,9 @@ export const starterSections: { [K in SectionKey]: SectionContent<K> } = {
     heading: "Why Choose Us",
     badges: [
       { icon: "truck", title: "Mobile Service", text: "We come to your location." },
-      { icon: "award", title: "Expert Technicians", text: "Highly experienced professionals." },
+      { icon: "award", title: "Expert Technicians", text: "Trained/professional technicians." },
       { icon: "clock", title: "Fast Response", text: "Quick help when you need it." },
-      { icon: "shield", title: "Licensed & Insured", text: "Trained, professional technicians." },
+      { icon: "shield", title: "Licensed & Insured", text: "State licensed and certified." },
       { icon: "thumbs-up", title: "Satisfaction Guaranteed", text: "We're not done until you're happy." },
     ],
   },
